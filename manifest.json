@@ -5,21 +5,41 @@
   "archive": {
     "file": "wpe-device-bundle.tar.xz",
     "format": "tar.xz",
-    "size": 44361936,
-    "sha256": "a1dbbf3644ddece3acf1447288f8a5ffef687821902ba7ed82e482e64c7d4196",
+    "size": 44366604,
+    "sha256": "a1af078626fbd087a09bdacac1815f6c4d766af058f92fd4dc2bb54681413c92",
     "root": "wpe",
-    "member_count": 146,
-    "unpacked_file_bytes": 178960424,
-    "unpacked_size": 178960528,
+    "member_count": 147,
+    "unpacked_file_bytes": 178975408,
+    "unpacked_size": 178975512,
     "install_root": "/data/wpe"
   },
-  "frame_fix": "Round 3: vendor Mali deps resolve from the phone's own mounted system partition (/mnt/system/system/lib64 on LD_LIBRARY_PATH; no proprietary libs bundled), vendor-system EGL-loader route, snapshot timing/repeat diagnostics. Frames remain to be proven on device.",
+  "frame_fix": "Round 3: vendor Mali deps resolve from the phone's own mounted system partition (/mnt/system/system/lib64 on LD_LIBRARY_PATH), android.hardware.graphics.common@1.0.so also bundled (14,984 B, types-only HIDL lib) as fallback, vendor-system EGL-loader route, snapshot timing/repeat diagnostics. Frames remain to be proven on device.",
   "chunk_count": 4,
   "chunks": [
-    {"index": 0, "name": "wpe-device-bundle.tar.xz.part00", "size": 11090484, "sha256": "4830127a1369510459848ef3c18d938347752bf97a13af74238440767f57d6ff"},
-    {"index": 1, "name": "wpe-device-bundle.tar.xz.part01", "size": 11090484, "sha256": "c3d2d8d628d1dc628f138b634e4284803f78be373e63b8223683ab6b514de6f3"},
-    {"index": 2, "name": "wpe-device-bundle.tar.xz.part02", "size": 11090484, "sha256": "5ab64f3525b8b09035d8f34395ed74267ff936be23297ba9fac4e82632ab51fe"},
-    {"index": 3, "name": "wpe-device-bundle.tar.xz.part03", "size": 11090484, "sha256": "af451f83e8b52b35d958c8a9dc3a5c9da90e3e1ef7f13db3f61c4ba20e41cd7a"}
+    {
+      "index": 0,
+      "name": "wpe-device-bundle.tar.xz.part00",
+      "size": 11091651,
+      "sha256": "b49e25a74dee5b35f3680047b2369d1a4dba5817299d2d25c4f37cf8dd55c97f"
+    },
+    {
+      "index": 1,
+      "name": "wpe-device-bundle.tar.xz.part01",
+      "size": 11091651,
+      "sha256": "3be4b4fd628e7c7d5738b73f982b0957d2076153fa81fa4852417e2f62d1dd03"
+    },
+    {
+      "index": 2,
+      "name": "wpe-device-bundle.tar.xz.part02",
+      "size": 11091651,
+      "sha256": "780f52495099f158276001cb13d1095594911e28d303d6241d3bd8268689847b"
+    },
+    {
+      "index": 3,
+      "name": "wpe-device-bundle.tar.xz.part03",
+      "size": 11091651,
+      "sha256": "5a632b9c7c25b4a04729114dddc831c8ab600a0e7db7992d05f05a0eff490e4a"
+    }
   ],
   "download": {
     "github_repo": "ovo-6767/wpe-pd2031-bundle",
