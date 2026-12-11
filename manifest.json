@@ -5,40 +5,40 @@
   "archive": {
     "file": "wpe-device-bundle.tar.xz",
     "format": "tar.xz",
-    "size": 44366604,
-    "sha256": "a1af078626fbd087a09bdacac1815f6c4d766af058f92fd4dc2bb54681413c92",
+    "size": 44371136,
+    "sha256": "e8b007af121f741a8c27aa45f5b1dd0439a34e2a44698112546368e236653cbe",
     "root": "wpe",
     "member_count": 147,
-    "unpacked_file_bytes": 178975408,
-    "unpacked_size": 178975512,
+    "unpacked_file_bytes": 178993821,
+    "unpacked_size": 178993821,
     "install_root": "/data/wpe"
   },
-  "frame_fix": "Round 3: vendor Mali deps resolve from the phone's own mounted system partition (/mnt/system/system/lib64 on LD_LIBRARY_PATH), android.hardware.graphics.common@1.0.so also bundled (14,984 B, types-only HIDL lib) as fallback, vendor-system EGL-loader route, snapshot timing/repeat diagnostics. Frames remain to be proven on device.",
+  "frame_fix": "Round 4: full WPEPlatform vfunc audit/logging, env levers (EGL display real, screen announce/scale, force compositing, vblank), snapshot stream fallback; Skyward 10-attempt vendor matrix. Frames still to be proven on device.",
   "chunk_count": 4,
   "chunks": [
     {
       "index": 0,
       "name": "wpe-device-bundle.tar.xz.part00",
-      "size": 11091651,
-      "sha256": "b49e25a74dee5b35f3680047b2369d1a4dba5817299d2d25c4f37cf8dd55c97f"
+      "size": 11092784,
+      "sha256": "1b352fd296ce75f29ee964a4bd700f2c2ecd9d9fc1d89bc332dc03b8a5fb3c9f"
     },
     {
       "index": 1,
       "name": "wpe-device-bundle.tar.xz.part01",
-      "size": 11091651,
-      "sha256": "3be4b4fd628e7c7d5738b73f982b0957d2076153fa81fa4852417e2f62d1dd03"
+      "size": 11092784,
+      "sha256": "903b795b5aa75bb581c39c77d89d9cfb4e16b722c69b39cf697351714e08af7d"
     },
     {
       "index": 2,
       "name": "wpe-device-bundle.tar.xz.part02",
-      "size": 11091651,
-      "sha256": "780f52495099f158276001cb13d1095594911e28d303d6241d3bd8268689847b"
+      "size": 11092784,
+      "sha256": "c9ff8bfb14862dc1390a44d7382ea512c84f6338911d3150535e22347a1c6f8e"
     },
     {
       "index": 3,
       "name": "wpe-device-bundle.tar.xz.part03",
-      "size": 11091651,
-      "sha256": "5a632b9c7c25b4a04729114dddc831c8ab600a0e7db7992d05f05a0eff490e4a"
+      "size": 11092784,
+      "sha256": "6ccd00306aec46577bcb458a81a2bebfa324a3ec3e0a2008a42e350f2fbb1a81"
     }
   ],
   "download": {
