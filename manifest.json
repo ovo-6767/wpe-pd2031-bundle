@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "name": "wpe-pd2031-bundle",
+  "description": "WPE WebKit 2.55.1.1 device bundle for vivo PD2031 Skyward recovery, WiFi download chunks",
+  "archive": {
+    "file": "wpe-device-bundle.tar.gz",
+    "format": "tar.gz",
+    "size": 69948240,
+    "sha256": "959f644ace98ca6e8f7224b3f1b7f82e984dfe66423575072a4e73503c5d89ab",
+    "root": "wpe",
+    "member_count": 146,
+    "unpacked_file_bytes": 178924922,
+    "unpacked_size": 178925026,
+    "install_root": "/data/wpe"
+  },
+  "source_archive": {
+    "file": "wpe-device-bundle.tar.xz",
+    "format": "tar.xz",
+    "size": 44368244,
+    "sha256": "1502602507c1807d2fa4d89e34a9721f3facb804978aa1ee0b45b49950c3558b",
+    "note": "Repacked to tar.gz for Skyward flate2+tar; member inventory (paths/modes/symlinks/content hashes) verified identical."
+  },
+  "chunk_size": 14680064,
+  "chunk_count": 5,
+  "chunks": [
+    {
+      "index": 0,
+      "name": "wpe-device-bundle.tar.gz.part00",
+      "size": 14680064,
+      "sha256": "af8e601810c307f4f3e3c859c8af3d0054533d6a13b645209f7440342c184677"
+    },
+    {
+      "index": 1,
+      "name": "wpe-device-bundle.tar.gz.part01",
+      "size": 14680064,
+      "sha256": "6f1ec3f38f9a7342aa2b70315ff0e115368c2a09633f94bcf7e8d06cbf3dcab8"
+    },
+    {
+      "index": 2,
+      "name": "wpe-device-bundle.tar.gz.part02",
+      "size": 14680064,
+      "sha256": "957e712951f99eb2f8fad75475890b7bf65471085044bd8c551334a9856ebff6"
+    },
+    {
+      "index": 3,
+      "name": "wpe-device-bundle.tar.gz.part03",
+      "size": 14680064,
+      "sha256": "b03764ab9f6888c93acb3cbdc51d0c3d3a1742a487335f5dfa87cb28ca562d02"
+    },
+    {
+      "index": 4,
+      "name": "wpe-device-bundle.tar.gz.part04",
+      "size": 11227984,
+      "sha256": "924f2d0afb83d725ceb83ef03dabe311f693c418aa3908b6ce160836a37ce374"
+    }
+  ],
+  "download": {
+    "github_repo": "ovo-6767/wpe-pd2031-bundle",
+    "branch": "main",
+    "cdn_base": "https://cdn.jsdelivr.net/gh/ovo-6767/wpe-pd2031-bundle@main/",
+    "note": "Append chunk name to cdn_base. Verify each chunk sha256, concatenate in index order, verify archive sha256, then extract tar.gz (root wpe/) to /data."
+  }
+}

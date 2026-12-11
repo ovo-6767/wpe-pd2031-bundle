@@ -1,0 +1,7 @@
+archive wpe-device-bundle.tar.gz 69948240 959f644ace98ca6e8f7224b3f1b7f82e984dfe66423575072a4e73503c5d89ab
+unpacked_size 178925026
+chunk 0 wpe-device-bundle.tar.gz.part00 14680064 af8e601810c307f4f3e3c859c8af3d0054533d6a13b645209f7440342c184677
+chunk 1 wpe-device-bundle.tar.gz.part01 14680064 6f1ec3f38f9a7342aa2b70315ff0e115368c2a09633f94bcf7e8d06cbf3dcab8
+chunk 2 wpe-device-bundle.tar.gz.part02 14680064 957e712951f99eb2f8fad75475890b7bf65471085044bd8c551334a9856ebff6
+chunk 3 wpe-device-bundle.tar.gz.part03 14680064 b03764ab9f6888c93acb3cbdc51d0c3d3a1742a487335f5dfa87cb28ca562d02
+chunk 4 wpe-device-bundle.tar.gz.part04 11227984 924f2d0afb83d725ceb83ef03dabe311f693c418aa3908b6ce160836a37ce374
