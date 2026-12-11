@@ -5,40 +5,40 @@
   "archive": {
     "file": "wpe-device-bundle.tar.xz",
     "format": "tar.xz",
-    "size": 44371136,
-    "sha256": "e8b007af121f741a8c27aa45f5b1dd0439a34e2a44698112546368e236653cbe",
+    "size": 44506388,
+    "sha256": "24ff421c1cf3bf5931405a8e4be41970d5c4f45cf86d819aa961481c214b8493",
     "root": "wpe",
-    "member_count": 147,
-    "unpacked_file_bytes": 178993821,
-    "unpacked_size": 178993821,
+    "member_count": 154,
+    "unpacked_file_bytes": 179301162,
+    "unpacked_size": 179301162,
     "install_root": "/data/wpe"
   },
-  "frame_fix": "Round 4: full WPEPlatform vfunc audit/logging, env levers (EGL display real, screen announce/scale, force compositing, vblank), snapshot stream fallback; Skyward 10-attempt vendor matrix. Frames still to be proven on device.",
+  "round5": "AHardwareBuffer 60fps gate (WPE_AHW=1 stub) first, snapshot-present browser fallback with chrome/touch/pinyin/DNS shim/CA bundle.",
   "chunk_count": 4,
   "chunks": [
     {
       "index": 0,
       "name": "wpe-device-bundle.tar.xz.part00",
-      "size": 11092784,
-      "sha256": "1b352fd296ce75f29ee964a4bd700f2c2ecd9d9fc1d89bc332dc03b8a5fb3c9f"
+      "size": 11126597,
+      "sha256": "d289d7a72e91c5c1f1a06170937b68ec50efc4ece0d51fa3fbe23352f3e06294"
     },
     {
       "index": 1,
       "name": "wpe-device-bundle.tar.xz.part01",
-      "size": 11092784,
-      "sha256": "903b795b5aa75bb581c39c77d89d9cfb4e16b722c69b39cf697351714e08af7d"
+      "size": 11126597,
+      "sha256": "74d61533e0c1be166da434e4ab7cf2dcf56f95a1872d9c6b50bb8e9548a3258c"
     },
     {
       "index": 2,
       "name": "wpe-device-bundle.tar.xz.part02",
-      "size": 11092784,
-      "sha256": "c9ff8bfb14862dc1390a44d7382ea512c84f6338911d3150535e22347a1c6f8e"
+      "size": 11126597,
+      "sha256": "8e328bd1663c6c20fd08d2c7e75aa5fe843e13df037821c940fd7ea6c641c1be"
     },
     {
       "index": 3,
       "name": "wpe-device-bundle.tar.xz.part03",
-      "size": 11092784,
-      "sha256": "6ccd00306aec46577bcb458a81a2bebfa324a3ec3e0a2008a42e350f2fbb1a81"
+      "size": 11126597,
+      "sha256": "e752d3718e31bd3e446f85f4309cd41d0c987db941a36dc2b4e300eaceb378d0"
     }
   ],
   "download": {
